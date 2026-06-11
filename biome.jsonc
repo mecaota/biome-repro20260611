@@ -5,9 +5,7 @@
 			"correctness": {
 				"noUndeclaredDependencies": "on", // temp
 				"noUnresolvedImports": "on" // temp
-			},
-			"recommended": true
+			}
 		}
-	},
-	"vcs": { "clientKind": "git", "enabled": true, "useIgnoreFile": true }
+	}
 }
