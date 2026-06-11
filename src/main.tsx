@@ -1,10 +1,5 @@
 import { BananaButton } from "@molecules/bananaButton";
-import { StrictMode } from "react";
 
-export const renderApp = () => {
-	return (
-		<StrictMode>
-			<BananaButton />
-		</StrictMode>
-	);
+export const Component = () => {
+	return <BananaButton />;
 };

@@ -3,8 +3,7 @@
 	"linter": {
 		"rules": {
 			"correctness": {
-				"noUndeclaredDependencies": "on", // temp
-				"noUnresolvedImports": "on" // temp
+				"noUndeclaredDependencies": "on"
 			}
 		}
 	}
