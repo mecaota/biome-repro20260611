@@ -1,22 +1,22 @@
 {
-  "dependencies": {
-    "react": "19.2.7",
-    "react-dom": "19.2.7",
-    "react-router-dom": "7.17.0"
-  },
-  "devDependencies": {
-    "@biomejs/biome": "2.4.16",
+	"dependencies": {
+		"react": "19.2.7",
+		"react-dom": "19.2.7",
+		"react-router-dom": "7.17.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.4.16",
 		"@types/react": "19.2.17",
-    "@types/react-dom": "19.2.3"
-  },
-  "name": "biome-repro",
-  "private": true,
-  "scripts": {
-    "check": "biome check",
-    "ci": "biome ci",
-    "format": "biome format .",
-    "lint": "biome lint"
-  },
-  "type": "module",
-  "version": "0.0.0"
+		"@types/react-dom": "19.2.3"
+	},
+	"name": "biome-repro",
+	"private": true,
+	"scripts": {
+		"check": "biome check",
+		"ci": "biome ci",
+		"format": "biome format --write .",
+		"lint": "biome lint"
+	},
+	"type": "module",
+	"version": "0.0.0"
 }
